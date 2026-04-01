@@ -1,0 +1,14 @@
+/Users/emanuelkola/Downloads/Compiler-main/bin/Debug/net7.0/Detyre
+/Users/emanuelkola/Downloads/Compiler-main/bin/Debug/net7.0/Detyre.deps.json
+/Users/emanuelkola/Downloads/Compiler-main/bin/Debug/net7.0/Detyre.runtimeconfig.json
+/Users/emanuelkola/Downloads/Compiler-main/bin/Debug/net7.0/Detyre.dll
+/Users/emanuelkola/Downloads/Compiler-main/bin/Debug/net7.0/Detyre.pdb
+/Users/emanuelkola/Downloads/Compiler-main/obj/Debug/net7.0/Detyre.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emanuelkola/Downloads/Compiler-main/obj/Debug/net7.0/Detyre.AssemblyInfoInputs.cache
+/Users/emanuelkola/Downloads/Compiler-main/obj/Debug/net7.0/Detyre.AssemblyInfo.cs
+/Users/emanuelkola/Downloads/Compiler-main/obj/Debug/net7.0/Detyre.csproj.CoreCompileInputs.cache
+/Users/emanuelkola/Downloads/Compiler-main/obj/Debug/net7.0/Detyre.dll
+/Users/emanuelkola/Downloads/Compiler-main/obj/Debug/net7.0/refint/Detyre.dll
+/Users/emanuelkola/Downloads/Compiler-main/obj/Debug/net7.0/Detyre.pdb
+/Users/emanuelkola/Downloads/Compiler-main/obj/Debug/net7.0/Detyre.genruntimeconfig.cache
+/Users/emanuelkola/Downloads/Compiler-main/obj/Debug/net7.0/ref/Detyre.dll
